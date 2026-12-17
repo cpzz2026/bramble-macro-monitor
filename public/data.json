@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-16T17:45:15.833Z",
-  "asOf": "16 Dec 2026",
+  "generatedAt": "2026-12-17T13:57:00.160Z",
+  "asOf": "17 Dec 2026",
   "fredEnabled": false,
   "groupMeta": {
     "g-eq": "Equities",
@@ -15,11 +15,10 @@
         "key": "ftse",
         "n": "FTSE 100",
         "u": "index",
-        "v": "10,497",
-        "c": "−1.0%",
-        "dir": "down",
+        "v": "10,547",
+        "c": "+0.5%",
+        "dir": "up",
         "s": [
-          10903,
           10882,
           10690,
           10551,
@@ -42,17 +41,18 @@
           10791,
           10758,
           10605,
-          10497
+          10497,
+          10547
         ],
-        "pct": 47,
-        "r": "Softer — mid-range · 47th pct"
+        "pct": 52,
+        "r": "Firmer — mid-range · 52th pct"
       },
       {
         "key": "spx",
         "n": "S&P 500",
         "u": "index",
-        "v": "6,947",
-        "c": "+0.8%",
+        "v": "6,974",
+        "c": "+1.2%",
         "dir": "up",
         "s": [
           7592.4,
@@ -78,20 +78,19 @@
           7066.2,
           6984.6,
           6893.5,
-          6946.5
+          6974.1
         ],
-        "pct": 29,
-        "r": "Firmer — mid-range · 29th pct"
+        "pct": 31,
+        "r": "Firmer — mid-range · 31th pct"
       },
       {
         "key": "tesco",
         "n": "Tesco",
         "u": "pence · LSE",
-        "v": "539.0",
-        "c": "−1.2%",
+        "v": "535.0",
+        "c": "−0.7%",
         "dir": "down",
         "s": [
-          560.2,
           567.6,
           558.4,
           555,
@@ -114,10 +113,11 @@
           544.4,
           550.2,
           545.4,
-          539
+          539,
+          535
         ],
-        "pct": 88,
-        "r": "Softer — near 1-yr high · 88th pct"
+        "pct": 85,
+        "r": "Softer — near 1-yr high · 85th pct"
       }
     ],
     "g-rt": [
@@ -125,11 +125,10 @@
         "key": "gbp",
         "n": "GBP / USD",
         "u": "$ per £",
-        "v": "1.2742",
-        "c": "−0.8%",
-        "dir": "down",
+        "v": "1.2759",
+        "c": "+0.0%",
+        "dir": "flat",
         "s": [
-          1.3231,
           1.3216,
           1.3185,
           1.3205,
@@ -152,20 +151,20 @@
           1.2908,
           1.2917,
           1.2849,
-          1.2742
+          1.2841,
+          1.2759
         ],
         "pct": 0,
-        "r": "Softer — near 1-yr low · 0th pct"
+        "r": "Steady — near 1-yr low · 0th pct"
       },
       {
         "key": "us10y",
         "n": "US 10-yr",
         "u": "yield %",
-        "v": "4.89",
-        "c": "+5 bp",
+        "v": "4.94",
+        "c": "+4 bp",
         "dir": "up",
         "s": [
-          5.103,
           5.154,
           5.121,
           5.103,
@@ -188,10 +187,11 @@
           4.883,
           4.859,
           4.839,
-          4.891
+          4.895,
+          4.939
         ],
-        "pct": 76,
-        "r": "Firmer — mid-range · 76th pct"
+        "pct": 79,
+        "r": "Firmer — mid-range · 79th pct"
       },
       {
         "key": "gilt",
@@ -206,11 +206,10 @@
         "key": "brent",
         "n": "Brent crude",
         "u": "$/bbl",
-        "v": "84.52",
-        "c": "+3.4%",
+        "v": "86.96",
+        "c": "+2.8%",
         "dir": "up",
         "s": [
-          95.82,
           95.84,
           92.44,
           93.14,
@@ -233,10 +232,11 @@
           84.77,
           84.78,
           83.17,
-          84.52
+          86.18,
+          86.96
         ],
-        "pct": 32,
-        "r": "Firmer — mid-range · 32th pct"
+        "pct": 34,
+        "r": "Firmer — mid-range · 34th pct"
       }
     ],
     "g-ag": [
@@ -244,11 +244,10 @@
         "key": "wheat",
         "n": "Wheat",
         "u": "$/bushel · CBOT",
-        "v": "5.50",
-        "c": "−2.4%",
-        "dir": "down",
+        "v": "5.47",
+        "c": "+0.2%",
+        "dir": "up",
         "s": [
-          5.8425,
           5.9325,
           5.87,
           5.9525,
@@ -271,20 +270,20 @@
           5.3475,
           5.2875,
           5.6275,
-          5.495
+          5.4625,
+          5.4725
         ],
-        "pct": 19,
-        "r": "Softer — mid-range · 19th pct"
+        "pct": 18,
+        "r": "Firmer — mid-range · 18th pct"
       },
       {
         "key": "corn",
         "n": "Corn",
         "u": "$/bushel · CBOT",
-        "v": "4.40",
-        "c": "−1.0%",
-        "dir": "down",
+        "v": "4.39",
+        "c": "+0.3%",
+        "dir": "up",
         "s": [
-          4.425,
           4.455,
           4.4875,
           4.4675,
@@ -307,20 +306,20 @@
           4.2725,
           4.2525,
           4.4375,
-          4.395
+          4.3775,
+          4.3925
         ],
         "pct": 33,
-        "r": "Softer — mid-range · 33th pct"
+        "r": "Firmer — mid-range · 33th pct"
       },
       {
         "key": "soy",
         "n": "Soybeans",
         "u": "$/bushel · CBOT",
-        "v": "12.37",
-        "c": "+0.1%",
+        "v": "12.47",
+        "c": "+1.0%",
         "dir": "up",
         "s": [
-          12.27,
           12.43,
           12.29,
           12.255,
@@ -343,20 +342,20 @@
           12.643,
           12.54,
           12.405,
-          12.367
+          12.42,
+          12.47
         ],
-        "pct": 76,
-        "r": "Firmer — mid-range · 76th pct"
+        "pct": 79,
+        "r": "Firmer — mid-range · 79th pct"
       },
       {
         "key": "sugar",
         "n": "Sugar",
         "u": "¢/lb · raw NY",
-        "v": "17.56",
+        "v": "17.65",
         "c": "+0.6%",
         "dir": "up",
         "s": [
-          18.22,
           18.41,
           18.1,
           18.17,
@@ -379,20 +378,20 @@
           17.57,
           17.77,
           17.45,
-          17.56
+          17.55,
+          17.65
         ],
-        "pct": 72,
-        "r": "Firmer — mid-range · 72th pct"
+        "pct": 76,
+        "r": "Firmer — mid-range · 76th pct"
       },
       {
         "key": "cocoa",
         "n": "Cocoa",
         "u": "$/tonne · NY",
-        "v": "5,175",
-        "c": "+0.0%",
-        "dir": "flat",
+        "v": "5,332",
+        "c": "+2.6%",
+        "dir": "up",
         "s": [
-          5066,
           5119,
           5042,
           5030,
@@ -415,20 +414,20 @@
           5109,
           5231,
           5117,
-          5175
+          5195,
+          5332
         ],
-        "pct": 54,
-        "r": "Steady — mid-range · 54th pct"
+        "pct": 60,
+        "r": "Firmer — mid-range · 60th pct"
       },
       {
         "key": "coffee",
         "n": "Coffee",
         "u": "$/lb · arabica",
-        "v": "2.73",
-        "c": "+0.0%",
-        "dir": "flat",
+        "v": "2.79",
+        "c": "+2.5%",
+        "dir": "up",
         "s": [
-          2.802,
           2.7865,
           2.807,
           2.866,
@@ -451,10 +450,11 @@
           2.772,
           2.787,
           2.807,
-          2.728
+          2.81,
+          2.792
         ],
-        "pct": 10,
-        "r": "Steady — near 1-yr low · 10th pct"
+        "pct": 19,
+        "r": "Firmer — mid-range · 19th pct"
       },
       {
         "key": "urea",
@@ -510,7 +510,7 @@
     ]
   },
   "regime": {
-    "read": "<strong>Energy-led inflation risk is firming while equities slip.</strong> Brent near $84.52 and US 10-yr around 4.89% keep the higher-for-longer bias intact, even as softening grains leave a disinflation glide path open. The base case is a soft landing; the live risk is an energy-and-food squeeze.",
+    "read": "<strong>Energy-led inflation risk is firming while equities hold.</strong> Brent near $86.96 and US 10-yr around 4.94% keep the higher-for-longer bias intact, with food prices a swing factor. The base case is a soft landing; the live risk is an energy-and-food squeeze.",
     "tags": [
       {
         "label": "Rates bias",
@@ -518,11 +518,11 @@
       },
       {
         "label": "Inflation impulse",
-        "value": "Energy ↑ · Grains ↓"
+        "value": "Energy ↑ · Grains →"
       },
       {
         "label": "Risk appetite",
-        "value": "Risk-off"
+        "value": "Steady"
       },
       {
         "label": "Discount-rate view",
@@ -541,16 +541,16 @@
         {
           "cls": "u",
           "icon": "▲",
-          "text": "Brent $84.52"
+          "text": "Brent $86.96"
         },
         {
           "cls": "u",
           "icon": "▲",
-          "text": "US 10-yr 4.89%"
+          "text": "US 10-yr 4.94%"
         },
         {
-          "cls": "d",
-          "icon": "▼",
+          "cls": "u",
+          "icon": "▲",
           "text": "Wheat"
         },
         {
@@ -573,21 +573,21 @@
         {
           "cls": "u",
           "icon": "▲",
-          "text": "S&P +0.8%"
-        },
-        {
-          "cls": "d",
-          "icon": "▼",
-          "text": "GBP $1.2742"
-        },
-        {
-          "cls": "d",
-          "icon": "▼",
-          "text": "Corn"
+          "text": "S&P +1.2%"
         },
         {
           "cls": "f",
           "icon": "■",
+          "text": "GBP $1.2759"
+        },
+        {
+          "cls": "u",
+          "icon": "▲",
+          "text": "Corn"
+        },
+        {
+          "cls": "u",
+          "icon": "▲",
           "text": "Coffee"
         }
       ],
@@ -605,7 +605,7 @@
         {
           "cls": "u",
           "icon": "▲",
-          "text": "US 10-yr 4.89%"
+          "text": "US 10-yr 4.94%"
         },
         {
           "cls": "u",
@@ -626,12 +626,12 @@
       "id": "agri",
       "name": "Agri-input relief",
       "sub": "Grains ease off their peaks",
-      "status": "emerging",
-      "statusLabel": "Emerging",
+      "status": "tail",
+      "statusLabel": "Fading",
       "signals": [
         {
-          "cls": "d",
-          "icon": "▼",
+          "cls": "u",
+          "icon": "▲",
           "text": "Corn"
         },
         {
@@ -640,13 +640,13 @@
           "text": "Soybeans"
         },
         {
-          "cls": "d",
-          "icon": "▼",
+          "cls": "u",
+          "icon": "▲",
           "text": "Wheat"
         },
         {
-          "cls": "f",
-          "icon": "■",
+          "cls": "u",
+          "icon": "▲",
           "text": "Coffee"
         }
       ],
