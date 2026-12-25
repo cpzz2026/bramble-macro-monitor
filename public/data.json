@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-24T20:59:23.775Z",
-  "asOf": "24 Dec 2026",
+  "generatedAt": "2026-12-25T14:29:15.899Z",
+  "asOf": "25 Dec 2026",
   "fredEnabled": false,
   "groupMeta": {
     "g-eq": "Equities",
@@ -125,11 +125,10 @@
         "key": "gbp",
         "n": "GBP / USD",
         "u": "$ per £",
-        "v": "1.2791",
-        "c": "+0.3%",
-        "dir": "up",
+        "v": "1.2792",
+        "c": "−0.1%",
+        "dir": "down",
         "s": [
-          1.3095,
           1.3035,
           1.3112,
           1.3113,
@@ -152,10 +151,11 @@
           1.2783,
           1.2778,
           1.2798,
-          1.2791
+          1.275,
+          1.2792
         ],
-        "pct": 1,
-        "r": "Firmer — near 1-yr low · 1th pct"
+        "pct": 2,
+        "r": "Softer — near 1-yr low · 2th pct"
       },
       {
         "key": "us10y",
@@ -233,7 +233,7 @@
           90.61,
           93.9,
           90.65,
-          88.22
+          90.8
         ],
         "pct": 34,
         "r": "Softer — mid-range · 34th pct"
@@ -343,10 +343,10 @@
           12.953,
           12.675,
           12.848,
-          12.765
+          12.79
         ],
-        "pct": 87,
-        "r": "Softer — near 1-yr high · 87th pct"
+        "pct": 86,
+        "r": "Softer — near 1-yr high · 86th pct"
       },
       {
         "key": "sugar",
@@ -553,9 +553,9 @@
           "text": "S&P +0.7%"
         },
         {
-          "cls": "u",
-          "icon": "▲",
-          "text": "GBP $1.2791"
+          "cls": "d",
+          "icon": "▼",
+          "text": "GBP $1.2792"
         },
         {
           "cls": "d",
