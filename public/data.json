@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-31T21:41:23.571Z",
-  "asOf": "31 Dec 2026",
+  "generatedAt": "2027-01-01T15:32:21.689Z",
+  "asOf": "1 Jan 2027",
   "fredEnabled": false,
   "groupMeta": {
     "g-eq": "Equities",
@@ -125,11 +125,10 @@
         "key": "gbp",
         "n": "GBP / USD",
         "u": "$ per £",
-        "v": "1.2668",
-        "c": "−0.3%",
+        "v": "1.2667",
+        "c": "−0.1%",
         "dir": "down",
         "s": [
-          1.3107,
           1.3096,
           1.3041,
           1.3015,
@@ -152,7 +151,8 @@
           1.2786,
           1.2778,
           1.2732,
-          1.2668
+          1.2701,
+          1.2667
         ],
         "pct": 0,
         "r": "Softer — near 1-yr low · 0th pct"
@@ -206,8 +206,8 @@
         "key": "brent",
         "n": "Brent crude",
         "u": "$/bbl",
-        "v": "90.16",
-        "c": "+6.9%",
+        "v": "90.26",
+        "c": "+7.0%",
         "dir": "up",
         "s": [
           95.44,
@@ -233,7 +233,7 @@
           90.15,
           89.37,
           87.03,
-          90.16
+          90.33
         ],
         "pct": 40,
         "r": "Firmer — mid-range · 40th pct"
@@ -307,10 +307,10 @@
           4.375,
           4.4575,
           4.44,
-          4.4175
+          4.42
         ],
-        "pct": 39,
-        "r": "Softer — mid-range · 39th pct"
+        "pct": 38,
+        "r": "Softer — mid-range · 38th pct"
       },
       {
         "key": "soy",
@@ -343,18 +343,18 @@
           12.568,
           12.658,
           12.662,
-          12.688
+          12.785
         ],
-        "pct": 84,
-        "r": "Firmer — mid-range · 84th pct"
+        "pct": 83,
+        "r": "Firmer — mid-range · 83th pct"
       },
       {
         "key": "sugar",
         "n": "Sugar",
         "u": "¢/lb · raw NY",
         "v": "17.00",
-        "c": "+0.2%",
-        "dir": "up",
+        "c": "0.0%",
+        "dir": "flat",
         "s": [
           18.77,
           18.68,
@@ -382,27 +382,27 @@
           17
         ],
         "pct": 63,
-        "r": "Firmer — mid-range · 63th pct"
+        "r": "Steady — mid-range · 63th pct"
       },
       {
         "key": "cocoa",
         "n": "Cocoa",
         "u": "$/tonne · NY",
-        "v": "5,167",
-        "c": "−2.9%",
-        "dir": "down",
+        "v": "5,222",
+        "c": "+0.2%",
+        "dir": "up",
         "s": [
-          5167
+          5222
         ],
         "pct": null,
-        "r": "Softer on the session"
+        "r": "Firmer on the session"
       },
       {
         "key": "coffee",
         "n": "Coffee",
         "u": "$/lb · arabica",
-        "v": "2.81",
-        "c": "−0.8%",
+        "v": "2.74",
+        "c": "−0.1%",
         "dir": "down",
         "s": [
           2.8085,
@@ -428,10 +428,10 @@
           2.878,
           2.8285,
           2.8375,
-          2.8145
+          2.82
         ],
-        "pct": 23,
-        "r": "Softer — mid-range · 23th pct"
+        "pct": 10,
+        "r": "Softer — near 1-yr low · 10th pct"
       },
       {
         "key": "urea",
@@ -487,7 +487,7 @@
     ]
   },
   "regime": {
-    "read": "<strong>Energy-led inflation risk is firming while equities hold.</strong> Brent near $90.16 and US 10-yr around 5.20% keep the higher-for-longer bias intact, even as softening grains leave a disinflation glide path open. The base case is a soft landing; the live risk is an energy-and-food squeeze.",
+    "read": "<strong>Energy-led inflation risk is firming while equities hold.</strong> Brent near $90.26 and US 10-yr around 5.20% keep the higher-for-longer bias intact, even as softening grains leave a disinflation glide path open. The base case is a soft landing; the live risk is an energy-and-food squeeze.",
     "tags": [
       {
         "label": "Rates bias",
@@ -518,7 +518,7 @@
         {
           "cls": "u",
           "icon": "▲",
-          "text": "Brent $90.16"
+          "text": "Brent $90.26"
         },
         {
           "cls": "u",
@@ -531,8 +531,8 @@
           "text": "Wheat"
         },
         {
-          "cls": "u",
-          "icon": "▲",
+          "cls": "f",
+          "icon": "■",
           "text": "Sugar"
         }
       ],
@@ -555,7 +555,7 @@
         {
           "cls": "d",
           "icon": "▼",
-          "text": "GBP $1.2668"
+          "text": "GBP $1.2667"
         },
         {
           "cls": "d",
